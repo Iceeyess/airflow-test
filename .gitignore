@@ -6,3 +6,28 @@
 ./config
 ./logs
 ./plugins
+
+
+# Логи Airflow
+logs/
+*.log
+
+# Временные файлы и кэш
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Файлы PyCharm
+.idea/
+
+# Виртуальное окружение (если лежит рядом)
+.venv/
+venv/
+env/
+
+# Airflow-специфичные
+airflow.db
+webserver_config.py
+unittests.cfg
+
+/config
